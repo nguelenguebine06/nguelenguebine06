@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Nguebine Nguele
+# 👋 Hi, I'm Ngebine Lumière
 
 ### 🎓 Engineering Student | Artificial Intelligence & Machine Learning
 
