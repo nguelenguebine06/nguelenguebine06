@@ -72,14 +72,6 @@ A local RAG-based assistant designed to retrieve reliable information from hospi
 
 ---
 
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nguelenguebine06&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nguelenguebine06&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
 ### 🤝 Let's Connect
 
 I'm always interested in connecting with engineers, researchers, developers and people passionate about technology and innovation.
